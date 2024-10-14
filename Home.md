@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1> Welcome to the wiki! </h1>
+<h1> Welcome to the Linkle wiki! </h1>
 
 </div>
 

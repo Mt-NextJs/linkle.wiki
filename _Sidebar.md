@@ -2,6 +2,7 @@
 
 # Ground Rule
 
+- [How We coWork](https://github.com/Mt-NextJs/linkle/wiki/Coworking)
 - [Branch Strategy](https://github.com/Mt-NextJs/linkle/wiki/Branch-strategy)
 - [Commit Convention](https://github.com/Mt-NextJs/linkle/wiki/Commit-convention)
 - [Code Convention](https://github.com/Mt-NextJs/linkle/wiki/Code-convention)
@@ -10,6 +11,8 @@
 
 - [Issue template](https://github.com/Mt-NextJs/linkle/wiki/Issue-template)
 - [Pull Request template](https://github.com/Mt-NextJs/linkle/wiki/PR-template)
+- [Daily Scrum](https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum)
+- [Weekly Sprint](https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint)
 
 # Agile Process
 
