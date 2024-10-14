@@ -1,15 +1,19 @@
-# 🏠 [Home]()
+# [Home](https://github.com/Mt-NextJs/linkle/wiki/)
 
-# 📚 Ground Rule
+# Ground Rule
 
-- [Branch Strategy]()
-- [Commit Convention]()
-- [Issue template]()
-- [Code Convention]()
+- [Branch Strategy](https://github.com/Mt-NextJs/linkle/wiki/Branch-strategy)
+- [Commit Convention](https://github.com/Mt-NextJs/linkle/wiki/Commit-convention)
+- [Code Convention](https://github.com/Mt-NextJs/linkle/wiki/Code-convention)
+
+# Template
+
+- [Issue template](https://github.com/Mt-NextJs/linkle/wiki/Issue-template)
+- [Pull Request template](https://github.com/Mt-NextJs/linkle/wiki/PR-template)
 
 # Agile Process
 
-<h2>📝 Daily Scrum<h2>
+<h2>Daily Scrum<h2>
 <details> 
 <summary>1주차</summary>
 <ul>
@@ -35,7 +39,7 @@
 </ul>
 </details>
 
-<h2>📆 Weekly Session<h2>
+<h2>Weekly Session<h2>
 <detail>
 <ul>
 <li><a href="">working...</a></li>
