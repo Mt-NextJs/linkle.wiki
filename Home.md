@@ -43,12 +43,6 @@
 <table>
   <tr>
     <th>October 2024</th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
   </tr>
   <tr>
     <td>Sun</td>
@@ -111,12 +105,6 @@
 <table>
   <tr>
     <th>November 2024</th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
   </tr>
   <tr>
     <td>Sun</td>
