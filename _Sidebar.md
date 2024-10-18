@@ -62,12 +62,12 @@
 
 ## Weekly Sprint
 
-<details> 
+<details>
   <summary>주차별 스프린트 회고 내용</summary>
   <ul>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-1st-Week">Weekly Sprint 1주차</a></li>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-2nd-Week">Weekly Sprint 2주차</a></li>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-3rd-Week">Weekly Sprint 3주차</a></li>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-4th-Week">Weekly Sprint 4주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-1st">Weekly Sprint 1주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-2nd">Weekly Sprint 2주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-3rd">Weekly Sprint 3주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-4th">Weekly Sprint 4주차</a></li>
   </ul>
 </details>
