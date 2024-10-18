@@ -1,10 +1,9 @@
 <div align="center">
-
+<img src="https://github.com/user-attachments/assets/fb77340a-cf13-4e64-8d11-67b5504d1939" alt="Project Image" width="100%"/>
 <h1> Welcome to the Linkle Wiki! </h1>
-<h2>소셜링크 정리 웹페이지 'IN MY LINK' 1차 고도화 프로젝트</h2 >
+<h2>Collaboration and Documentation hub for the project 'Linkle'</h2>
 
-<p>Collaboration and Documentation hub for the project 'Linkle'</p>
-
+<p>소셜링크 정리 웹페이지 'IN MY LINK' 1차 고도화 프로젝트</p >
 </div>
 
 <br>
