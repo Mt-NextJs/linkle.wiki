@@ -16,35 +16,62 @@
 
 # Agile Process
 
-<h2>Daily Scrum<h2>
+## Daily Scrum
+
 <details> 
-<summary>1주차</summary>
-<ul>
-<li><a href="">working...</a></li>
-</ul>
-</details>
-<details> 
-<summary>2주차</summary>
-<ul>
-<li><a href="">working...</a></li>
-</ul>
-</details>
-<details>
-<summary>3주차</summary>
-<ul>
-<li><a href="">working...</a></li>
-</ul>
-</details>
-<details>
-<summary>4주차</summary>
-<ul>
-<li><a href="">working...</a></li>
-</ul>
+  <summary>1주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-1st-Week">Daily Scrum 1주차</a></li>
+  </ul>
 </details>
 
-<h2>Weekly Session<h2>
-<detail>
-<ul>
-<li><a href="">working...</a></li>
-</ul>
-</detail>
+<details> 
+  <summary>2주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-2nd-Week">Daily Scrum 2주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>3주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-3rd-Week">Daily Scrum 3주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>4주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-4th-Week">Daily Scrum 4주차</a></li>
+  </ul>
+</details>
+
+## Weekly Sprint
+
+<details> 
+  <summary>1주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-1st-Week">Weekly Sprint 1주차</a></li>
+  </ul>
+</details>
+
+<details> 
+  <summary>2주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-2nd-Week">Weekly Sprint 2주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>3주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-3rd-Week">Weekly Sprint 3주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>4주차</summary>
+  <ul>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-4th-Week">Weekly Sprint 4주차</a></li>
+  </ul>
+</details>
