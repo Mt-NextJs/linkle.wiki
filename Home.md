@@ -193,11 +193,11 @@
     <th>Closing</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-1st-Week">24.10.07</a></td>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-2nd-Week">24.10.14</a></td>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-3rd-Week">24.10.21</a></td>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-4th-Week">24.10.28</a></td>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-closing">24.11.01</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-1st">24.10.07</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-2nd">24.10.14</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-3rd">24.10.21</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-4th">24.10.28</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/weekly-closing">24.11.01</a></td>
   </tr>
 </table>
 
