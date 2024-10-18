@@ -19,59 +19,55 @@
 ## Daily Scrum
 
 <details> 
-  <summary>1주차</summary>
+  <summary>1주차 작업 내용</summary>
   <ul>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-1st-Week">Daily Scrum 1주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.08">24.10.08</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.10">24.10.10</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.11">24.10.11</a></li>
   </ul>
 </details>
 
 <details> 
-  <summary>2주차</summary>
+  <summary>2주차 작업 내용</summary>
   <ul>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-2nd-Week">Daily Scrum 2주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.14">24.10.14</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.15">24.10.15</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.16">24.10.16</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.17">24.10.17</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.18">24.10.18</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>3주차</summary>
+  <summary>3주차 작업 내용</summary>
   <ul>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-3rd-Week">Daily Scrum 3주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.21">24.10.21</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.22">24.10.22</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.23">24.10.23</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.24">24.10.24</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.25">24.10.25</a></li>
   </ul>
 </details>
 
 <details>
-  <summary>4주차</summary>
+  <summary>4주차 작업 내용</summary>
   <ul>
-    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum-4th-Week">Daily Scrum 4주차</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.28">24.10.28</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.29">24.10.29</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.30">24.10.30</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.10.31">24.10.31</a></li>
+    <li><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.01">24.11.01</a></li>
   </ul>
 </details>
 
 ## Weekly Sprint
 
 <details> 
-  <summary>1주차</summary>
+  <summary>주차별 스프린트 회고 내용</summary>
   <ul>
     <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-1st-Week">Weekly Sprint 1주차</a></li>
-  </ul>
-</details>
-
-<details> 
-  <summary>2주차</summary>
-  <ul>
     <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-2nd-Week">Weekly Sprint 2주차</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary>3주차</summary>
-  <ul>
     <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-3rd-Week">Weekly Sprint 3주차</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary>4주차</summary>
-  <ul>
     <li><a href="https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint-4th-Week">Weekly Sprint 4주차</a></li>
   </ul>
 </details>

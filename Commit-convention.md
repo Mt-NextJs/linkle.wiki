@@ -16,8 +16,8 @@
 | :white_check_mark: `:white_check_mark:` | Test             | 테스트 코드, 리팩토링 테스트 코드 추가                |
 | :truck: `:truck:`                       | Rename           | 파일 혹은 몰더명 수정하거나 옮기는 작업만 한 경우     |
 | :fire: `:fire:`                         | Remove           | 파일을 삭제하는 작업만 한 경우                        |
-| :label: `:label:`                       | Type             | 타입을 수정한 경우                                    |
-| :speech_balloon: `:speech_balloon:`     | Comment          | 필요한 주석 추가 및 변경                              |
+| :label: `:label:`                       | Type             | 타입을 수정한 경우                                    |
+| :speech_balloon: `:speech_balloon:`     | Comment          | 필요한 주석 추가 및 변경                              |
 
 ## [태그이름] + 설명 + #이슈번호
 

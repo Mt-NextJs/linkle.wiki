@@ -1,5 +1,7 @@
 # Code Convention
 
+# Code Style Guide
+
 - 변수 선언 시 `const`를 기본값으로 합니다, `let`은 재할당이 필요한 경우에만 사용합니다.
 - 주석은 설명하고자 하는 대상의 위에 쓰되, 간략하게 작성합니다.
 - img 태그에 alt를 한글로 필수적으로 작성합니다.
@@ -7,9 +9,9 @@
 - 함수 선언 시 표현식으로 사용하며, callBack 함수의 경우에는 화살표 함수를 사용합니다.
 - 컴포넌트는 export default로, 다른 요소는 export로 내보냅니다.
 
-## Naming
+## Naming Guide
 
-- Component 파일명은 PascalCase를 사용합니다. (ex. `Header.jsx`, `CookieBanner.jsx`)
+- Component 파일명은 kebab case를 사용합니다. (ex. `kebab-case-naming-convention.jsx`)
 - Non-Component 파일명은 camelCase를 사용합니다. (ex. `cookieHelper.js`, `fetchApi.js`)
 - 속성명은 camelCase를 사용합니다. (ex. `className`, `onClick`)
 - 변수명은 camelCase를 사용합니다.
