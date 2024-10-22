@@ -1,6 +1,6 @@
-# 📅 Daily Scrum Template
+# 📅 Daily Scrum
 
-## 날짜: YYYY-MM-DD
+## 날짜: 2024-10-22
 
 ## 참여자:
 
