@@ -79,6 +79,9 @@
   - admin order api 테스트
   - block - image, video 에 제출하는 input 유효성 검사 방법 탐색
   - drag n drop 유려하게 할 수 있는 방법 탐색
+  - block - image, video 박스에 shadow 적용
+  - layout question icon 컴포넌트 분리
+  - block 생성 api 공통 함수로 만드는 작업
 - **장애물**:
   - API 호출 결과 400 에러 발생과 관련한 멘토님의 피드백 필요
 
