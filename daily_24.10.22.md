@@ -84,6 +84,8 @@
   - layout question icon 컴포넌트 분리
   - block 생성 api 공통 함수로 만드는 작업
   - question icon 컴포넌트 hover 영역 조절
+  - Contour (구분선) 컴포넌트 작성
+  - 블록 선택하기 모달 작성
 - **장애물**:
   - API 호출 결과 400 에러 발생과 관련한 멘토님의 피드백 필요
 
