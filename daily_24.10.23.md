@@ -87,22 +87,21 @@
 ### **김승원**
 
 - **어제 완료한 작업**:
-- admin order api 테스트
-- block - image, video 에 제출하는 input 유효성 검사 방법 탐색
-- drag n drop 유려하게 할 수 있는 방법 탐색
-- block - image, video 박스에 shadow 적용
-- layout question icon 컴포넌트 분리
-- block 생성 api 공통 함수로 만드는 작업
-- question icon 컴포넌트 hover 영역 조절
-- Contour (구분선) 컴포넌트 작성
-- 블록 선택하기 모달 작성
+ - admin order api 테스트
+ - block - image, video 에 제출하는 input 유효성 검사 방법 탐색
+ - drag n drop 유려하게 할 수 있는 방법 탐색
+ - block - image, video 박스에 shadow 적용
+ - layout question icon 컴포넌트 분리
+ - block 생성 api 공통 함수로 만드는 작업
+ - question icon 컴포넌트 hover 영역 조절
+ - Contour (구분선) 컴포넌트 작성
+ - 블록 선택하기 모달 작성
 
 - **오늘 계획된 작업**:
-- 블록 선택하기 모달 배경 bg-black + opacity 적용
-- 구분선 링크 클릭 시 주소 변경 (divide -> divider)
-- admin order api 테스트
-- **장애물**:
-  - UI/UX 일관성 유지
+ - 블록 선택하기 모달 배경 bg-black + opacity 적용
+ - 구분선 링크 클릭 시 주소 변경 (divide -> divider)
+ - admin order api 테스트
+
 
 ---
 ## 진행 중 주요 이슈:
