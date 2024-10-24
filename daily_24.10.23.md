@@ -101,6 +101,7 @@
   - 블록 선택하기 모달 배경 bg-black + opacity 적용
   - 구분선 링크 클릭 시 주소 변경 (divide -> divider)
   - admin order api 테스트
+  - DND 테스트
 
 
 ---
