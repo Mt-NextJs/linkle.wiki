@@ -1,10 +1,11 @@
-# 📅 Daily Scrum Template
+# 📅 Daily Scrum
 
 ## 날짜: 2024-10-24
 
 ## 참여자:
 
 - 김민경
+- 안승지
 
 ---
 
