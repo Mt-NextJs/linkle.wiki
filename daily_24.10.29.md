@@ -1,4 +1,4 @@
-# 📅 Daily Scrum Template
+# 📅 Daily Scrum
 
 ## 날짜: YYYY-MM-DD
 
