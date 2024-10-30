@@ -2,7 +2,7 @@
 
 | Git Imoji                               | Tag Name        | Description                                           |
 | --------------------------------------- | --------------- | ----------------------------------------------------- |
-| :sparkles: `:sparkles:`                 | Feature         | 새로운 기능 추가                                      |
+| :sparkles: `:sparkles:`                 | Feat            | 새로운 기능 추가                                      |
 | :bug: `:bug: `                          | Fix             | 버그수정                                              |
 | :art: `:art:`                           | Style           | 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우 |
 | :lipstick: `:lipstick:`                 | Design          | CSS 등 사용자 UI 변경 및 설계                         |
