@@ -142,33 +142,33 @@
     <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.06">6</a></td>
     <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.07">7</a></td>
     <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.08">8</a></td>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.09">9</a></td>
+    <td>9</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.10">10</a></td>
+    <td>10</td>
     <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.11">11</a></td>
-    <td>12</td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.12">12</a></td>
     <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.13">13</a></td>
-    <td>14</td>
-    <td>15</td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.14">14</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.15">15</a></td>
     <td>16</td>
   </tr>
   <tr>
-    <td>17</td>
-    <td>18</td>
-    <td>19</td>
-    <td>20</td>
-    <td>21</td>
-    <td>22</td>
+    <td>17</td></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.18">18</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.19">19</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.20">20</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.21">21</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.22">22</a></td>
     <td>23</td>
   </tr>
   <tr>
     <td>24</td>
-    <td>25</td>
-    <td>26</td>
-    <td>27</td>
-    <td>28</td>
-    <td>29</td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.25">25</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.26">26</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.27">27</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.28">28</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/daily_24.11.29">29</a></td>
     <td>30</td>
   </tr>
 </table>
