@@ -201,3 +201,24 @@
 </table>
 
 </div>
+
+<div align="center">
+
+<h2>💫 Extension Sprint Discussion</h2>
+
+<table>
+  <tr>
+    <th>Extension 1</th>
+    <th>Extension 2</th>
+    <th>Extension 3</th>
+    <th>Finish</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/extension-1st">24.11.09</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/extension-2nd">24.11.16</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/extension-3rd">24.11.23</a></td>
+    <td><a href="https://github.com/Mt-NextJs/linkle/wiki/extension-4th">24.11.31</a></td>
+  </tr>
+</table>
+
+</div>
