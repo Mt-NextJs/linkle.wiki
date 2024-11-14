@@ -1,7 +1,5 @@
 # 📅 Daily Scrum Template
 
-## 날짜: YYYY-MM-DD
-
 ## 참여자:
 
 - 김승원
