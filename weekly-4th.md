@@ -1,6 +1,6 @@
 # 📝 Weekly Sprint Retrospective Template
 
-## 날짜: YYYY-MM-DD
+## 날짜: 2024-11-24
 
 ## 참여자:
 
